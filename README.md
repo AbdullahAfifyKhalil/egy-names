@@ -27,6 +27,7 @@
 [![Medium](https://img.shields.io/badge/Medium-14D_Engine-00AB6C)](https://medium.com/@abdullah.afify/the-secret-code-of-egyptian-names-how-we-engineered-a-14-dimensional-nlp-engine-5205db7f04f4)
 [![Documentation](https://img.shields.io/badge/Documentation-Complete_API_Reference-blue.svg)](DOCUMENTATION.md)
 [![License: MIT](https://img.shields.io/badge/License-MIT-green.svg)](https://opensource.org/licenses/MIT)
+[![Sponsor](https://img.shields.io/badge/Sponsor-%E2%9D%A4-ea4aaa?logo=githubsponsors&logoColor=white)](https://github.com/sponsors/AbdullahAfifyKhalil?frequency=one-time)
 
 **Live:** PyPI / npm / pub.dev / NuGet / Maven Central `0.3.6` · Packagist `afify/egy-names` `0.3.7` · source tag [`v0.3.8`](https://github.com/AbdullahAfifyKhalil/egy-names/releases/tag/v0.3.8) (Swift, C++, JitPack) · Faker `0.1.2` / `0.1.3`. Product page: [afify.co/egy-names](https://afify.co/egy-names).
 
@@ -34,7 +35,7 @@
 <br />
 **Python** | **TypeScript / JavaScript** | **PHP** | **.NET / C#** | **Flutter / Dart** | **Swift (iOS/macOS)** | **Java / Kotlin** | **C++ (C++20/17)** | **Faker** | **Hugging Face**
 
-[Site · origin, lab, demo](https://afify.co/egy-names) | [Complete API Reference & Documentation](DOCUMENTATION.md) | [Why you need this](#why-you-need-this) | [Accuracy](#accuracy) | [Try it in 30 seconds](#try-it-in-30-seconds) | [Why Egyptian Names?](#why-egyptian-names-are-unique-and-computationally-complex) | [Feature Deep Dive](#feature-engineering-deep-dive) | [Grounded Generation Engine](#the-mathematics-of-grounded-patronymic-generation) | [Multi-Language Usage](#installation-and-multi-language-usage) | [Faker Companion](#faker-companion-faker-egy-names) | [Hugging Face](#hugging-face-datasets-and-model) | [Medium](https://medium.com/@abdullah.afify/the-secret-code-of-egyptian-names-how-we-engineered-a-14-dimensional-nlp-engine-5205db7f04f4) | [License](#license)
+[Site · origin, lab, demo](https://afify.co/egy-names) | [Complete API Reference & Documentation](DOCUMENTATION.md) | [Why you need this](#why-you-need-this) | [Accuracy](#accuracy) | [Try it in 30 seconds](#try-it-in-30-seconds) | [Why Egyptian Names?](#why-egyptian-names-are-unique-and-computationally-complex) | [Feature Deep Dive](#feature-engineering-deep-dive) | [Grounded Generation Engine](#the-mathematics-of-grounded-patronymic-generation) | [Multi-Language Usage](#installation-and-multi-language-usage) | [Faker Companion](#faker-companion-faker-egy-names) | [Hugging Face](#hugging-face-datasets-and-model) | [Medium](https://medium.com/@abdullah.afify/the-secret-code-of-egyptian-names-how-we-engineered-a-14-dimensional-nlp-engine-5205db7f04f4) | [Sponsor](#support-egy-names--afify-open-source) | [License](#license)
 
 </div>
 
@@ -598,6 +599,17 @@ The position of a name within an Egyptian patronymic chain defines its legal and
 When processing unspaced Arabic text (`محمدأحمدعليحسنالشناوي`), the library executes a shortest-path dynamic programming algorithm over Unicode codepoints:
 
 $$\text{Cost}(i) = \min_{j < i} \Big( \text{Cost}(j) + \text{BaseCost} + \text{Bonus}(\text{Freq}_{j..i}) + \lambda \cdot \text{Length}_{j..i} \Big)$$
+
+---
+
+## Support Egy-Names & Afify Open Source
+
+`egy-names` is 100% free, MIT-licensed, and offline-first — built by **[Afify Enterprises](https://afify.co)**.
+
+If `egy-names` saves your team time on KYC, forms, OCR, localization, or test fixtures, you can back **Egy-Names, [ModelDive](https://github.com/AbdullahAfifyKhalil/ModelDive), and upcoming open-source releases from [Afify Enterprises](https://afify.co)** with a quick **[one-time contribution (no subscription needed)](https://github.com/sponsors/AbdullahAfifyKhalil?frequency=one-time)** or **[monthly sponsorship](https://github.com/sponsors/AbdullahAfifyKhalil)**:
+
+[![One-Time Support](https://img.shields.io/badge/One--Time%20Support-%E2%9D%A4%20No%20Subscription-ea4aaa?style=for-the-badge&logo=githubsponsors&logoColor=white)](https://github.com/sponsors/AbdullahAfifyKhalil?frequency=one-time)
+[![Monthly Sponsor](https://img.shields.io/badge/Monthly%20Sponsor-GitHub%20Sponsors-db2777?style=for-the-badge&logo=githubsponsors&logoColor=white)](https://github.com/sponsors/AbdullahAfifyKhalil)
 
 ---
 

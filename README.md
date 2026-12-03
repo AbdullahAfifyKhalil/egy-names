@@ -35,7 +35,7 @@
 <br />
 **Python** | **TypeScript / JavaScript** | **PHP** | **.NET / C#** | **Flutter / Dart** | **Swift (iOS/macOS)** | **Java / Kotlin** | **C++ (C++20/17)** | **Faker** | **Hugging Face**
 
-[Site · origin, lab, demo](https://afify.co/egy-names) | [Complete API Reference & Documentation](DOCUMENTATION.md) | [Why you need this](#why-you-need-this) | [Accuracy](#accuracy) | [Try it in 30 seconds](#try-it-in-30-seconds) | [Why Egyptian Names?](#why-egyptian-names-are-unique-and-computationally-complex) | [Feature Deep Dive](#feature-engineering-deep-dive) | [Grounded Generation Engine](#the-mathematics-of-grounded-patronymic-generation) | [Multi-Language Usage](#installation-and-multi-language-usage) | [Faker Companion](#faker-companion-faker-egy-names) | [Hugging Face](#hugging-face-datasets-and-model) | [Medium](https://medium.com/@abdullah.afify/the-secret-code-of-egyptian-names-how-we-engineered-a-14-dimensional-nlp-engine-5205db7f04f4) | [Sponsor](#support-egy-names--afify-open-source) | [License](#license)
+[Site · origin, lab, demo](https://afify.co/egy-names) | [Complete API Reference & Documentation](DOCUMENTATION.md) | [Why you need this](#why-you-need-this) | [Accuracy](#accuracy) | [Try it in 30 seconds](#try-it-in-30-seconds) | [Why Egyptian Names?](#why-egyptian-names-are-unique-and-computationally-complex) | [Feature Deep Dive](#feature-engineering-deep-dive) | [Grounded Generation Engine](#the-mathematics-of-grounded-patronymic-generation) | [Multi-Language Usage](#installation-and-multi-language-usage) | [Faker Companion](#faker-companion-faker-egy-names) | [Hugging Face](#hugging-face-datasets-and-model) | [Medium](https://medium.com/@abdullah.afify/the-secret-code-of-egyptian-names-how-we-engineered-a-14-dimensional-nlp-engine-5205db7f04f4) | [Sponsor](#support) | [License](#license)
 
 </div>
 
@@ -602,11 +602,11 @@ $$\text{Cost}(i) = \min_{j < i} \Big( \text{Cost}(j) + \text{BaseCost} + \text{B
 
 ---
 
-## Support Egy-Names & Afify Open Source
+## Support
 
 `egy-names` is 100% free, MIT-licensed, and offline-first — built by **[Afify Enterprises](https://afify.co)**.
 
-If `egy-names` saves your team time on KYC, forms, OCR, localization, or test fixtures, you can back **Egy-Names, [ModelDive](https://github.com/AbdullahAfifyKhalil/ModelDive), and upcoming open-source releases from [Afify Enterprises](https://afify.co)** with a quick **[one-time contribution (no subscription needed)](https://github.com/sponsors/AbdullahAfifyKhalil?frequency=one-time)** or **[monthly sponsorship](https://github.com/sponsors/AbdullahAfifyKhalil)**:
+If `egy-names` has been useful to you and you would like to say thank you, optional **[one-time](https://github.com/sponsors/AbdullahAfifyKhalil?frequency=one-time)** or **[monthly](https://github.com/sponsors/AbdullahAfifyKhalil)** sponsorship is open on GitHub Sponsors — completely voluntary, with no perks, obligations, or promises attached.
 
 [![One-Time Support](https://img.shields.io/badge/One--Time%20Support-%E2%9D%A4%20No%20Subscription-ea4aaa?style=for-the-badge&logo=githubsponsors&logoColor=white)](https://github.com/sponsors/AbdullahAfifyKhalil?frequency=one-time)
 [![Monthly Sponsor](https://img.shields.io/badge/Monthly%20Sponsor-GitHub%20Sponsors-db2777?style=for-the-badge&logo=githubsponsors&logoColor=white)](https://github.com/sponsors/AbdullahAfifyKhalil)
